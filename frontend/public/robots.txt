@@ -1,0 +1,13 @@
+# robots.txt for https://aijazfurnishers.in
+
+User-agent: *
+Allow: /
+
+# Disallow specific folders or files (if any admin or private pages exist)
+Disallow: /admin/
+Disallow: /login/
+Disallow: /api/
+Disallow: /_next/
+
+# Sitemap location
+Sitemap: https://aijazfurnishers.in/sitemap.xml
